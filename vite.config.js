@@ -5,5 +5,5 @@ import react from '@vitejs/plugin-react'
 export default defineConfig(({ mode }) => ({
   plugins: [react()],
   // Use root base in dev; keep GitHub Pages base in production builds.
-  base: mode === 'production' ? '/memory-management/' : '/',
+  base: mode === 'production' ? '/memory-management-diagram/' : '/',
 }))
